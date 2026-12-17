@@ -2,10 +2,7 @@
 # Edit freely: rows render top to bottom. `url` is optional and should only
 # point off-site; internal pages are intentionally not linked from the menu.
 
-experience:
-  - org: GitHub
-    role: Brand designer
-    date: Now
+projects:
   - org: Very Cool Studio
     role: Founder
     date: Now
@@ -15,25 +12,19 @@ experience:
     date: Now
     url: https://songclubrecords.com/
 
-selected_work:
-  - client: GitHub
-    project: Brand refactor
+work:
+  - client: Anthropic
     year: "2026"
+  - client: GitHub
+    year: "2024"
   - client: Webflow
-    project: Rebrand
-    year: "2023"
+    year: "2022"
   - client: Intercom
-    project: Medium Rare Books
-    year: "2018"
-  - client: Intercom
-    project: Or You Could Use Intercom
-    year: "2018"
-  - client: Cosmic
-    project: Making Good
-    year: "2018"
-  - client: Intercom
-    project: Building Intercom
     year: "2017"
+  - client: Apple
+    year: "2016"
+  - client: Qualtrics
+    year: "2014"
 
 elsewhere:
   - label: Instagram
