@@ -483,3 +483,10 @@ document.addEventListener('DOMContentLoaded', function () {
     })(canvases[i]);
   }
 });
+
+// Close the full-screen menu on mobile after following an in-page link
+function closeMobileMenu() {
+  var sideNav = document.getElementById('sideNav');
+  if (!sideNav || window.matchMedia('(min-width: 1024px)').matches) return;
+  if (sideNav.classList.contains('active')) toggleMenu();
+}

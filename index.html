@@ -1,11 +1,7 @@
 ---
 layout: default
-title: home
-theme: white
+theme: terrazzo
+title: No Context Kyle
+audio: no-context-kyle/no-context-kyle.mp3
 ---
-<script>
-  var workUrls = [
-    {% assign sorted_work = site.work | sort: "year" | reverse %}{% for post in sorted_work %}"{{ post.url }}"{% unless forloop.last %},{% endunless %}{% endfor %}
-  ];
-  window.location.replace(workUrls[Math.floor(Math.random() * workUrls.length)]);
-</script>
+{% include no-context-wall.html %}

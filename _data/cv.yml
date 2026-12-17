@@ -1,0 +1,44 @@
+# Drives the CV menu (_includes/cv-menu.html).
+# Edit freely: rows render top to bottom. `url` is optional and should only
+# point off-site; internal pages are intentionally not linked from the menu.
+
+experience:
+  - org: GitHub
+    role: Brand designer
+    date: Now
+  - org: Very Cool Studio
+    role: Founder
+    date: Now
+    url: https://verycoolstudio.com/
+  - org: Song Club Records
+    role: Runs it (poorly)
+    date: Now
+    url: https://songclubrecords.com/
+
+selected_work:
+  - client: GitHub
+    project: Brand refactor
+    year: "2026"
+  - client: Webflow
+    project: Rebrand
+    year: "2023"
+  - client: Intercom
+    project: Medium Rare Books
+    year: "2018"
+  - client: Intercom
+    project: Or You Could Use Intercom
+    year: "2018"
+  - client: Cosmic
+    project: Making Good
+    year: "2018"
+  - client: Intercom
+    project: Building Intercom
+    year: "2017"
+
+elsewhere:
+  - label: Instagram
+    url: https://www.instagram.com/verycoolstudio/
+  - label: Bluesky
+    url: https://bsky.app/profile/kylewaynebenson.com
+  - label: Substack
+    url: https://kylewaynebenson.substack.com/welcome
