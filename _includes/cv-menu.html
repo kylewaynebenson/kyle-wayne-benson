@@ -36,30 +36,6 @@
         {% endfor %}
       </div>
 
-      <div class="table w-full mt-10" style="border-collapse: collapse;">
-        <div class="table-row">
-          <span class="table-cell text-left pb-4 body italic">Elsewhere</span>
-          <span class="table-cell"></span>
-        </div>
-        {% for item in cv.elsewhere %}
-        <div class="table-row border-t border-dashed border-subtle">
-          <span class="table-cell body align-top py-1"><a href="{{ item.url }}" class="hover:text-black">{{ item.label }}</a></span>
-          <span class="table-cell text-right body align-top py-1">↗</span>
-        </div>
-        {% endfor %}
-      </div>
-
-      <div class="table w-full mt-10" style="border-collapse: collapse;">
-        <div class="table-row">
-          <span class="table-cell text-left pb-4 body italic">Contact</span>
-        </div>
-        <div class="table-row border-t border-dashed border-subtle">
-          <span class="table-cell body align-top py-1"><a href="mailto:{{ site.email }}" class="hover:text-black">{{ site.email }}</a></span>
-        </div>
-        <div class="table-row border-t border-dashed border-subtle">
-          <span class="table-cell body align-top py-1"><a href="#footer" class="hover:text-black" onclick="closeMobileMenu()">About me</a></span>
-        </div>
-      </div>
     </div>
 
     <a class="wave-text flex flex-1 items-center justify-center body text-subtle text-center bg-mint border-t border-dashed px-2 py-2 mt-10"

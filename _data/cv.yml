@@ -25,11 +25,3 @@ work:
     year: "2016"
   - client: Qualtrics
     year: "2014"
-
-elsewhere:
-  - label: Instagram
-    url: https://www.instagram.com/verycoolstudio/
-  - label: Bluesky
-    url: https://bsky.app/profile/kylewaynebenson.com
-  - label: Substack
-    url: https://kylewaynebenson.substack.com/welcome
