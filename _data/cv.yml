@@ -1,0 +1,27 @@
+# Drives the CV menu (_includes/cv-menu.html).
+# Edit freely: rows render top to bottom. `url` is optional and should only
+# point off-site; internal pages are intentionally not linked from the menu.
+
+projects:
+  - org: Very Cool Studio
+    role: Founder
+    date: Now
+    url: https://verycoolstudio.com/
+  - org: Song Club Records
+    role: Runs it (poorly)
+    date: Now
+    url: https://songclubrecords.com/
+
+work:
+  - client: Anthropic
+    year: "2026"
+  - client: GitHub
+    year: "2024"
+  - client: Webflow
+    year: "2022"
+  - client: Intercom
+    year: "2017"
+  - client: Apple
+    year: "2016"
+  - client: Qualtrics
+    year: "2014"

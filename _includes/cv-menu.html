@@ -1,0 +1,46 @@
+{% assign cv = site.data.cv %}
+<nav class="lg:sticky top-0 h-screen overflow-y-scroll min-h-full bg-lime flex flex-col" id="sideNav" aria-label="CV">
+  <div class="flex flex-col h-full">
+    <div class="px-2 py-2 text-subtle">
+
+      <div class="pb-10">
+        <a href="{{ '/' | relative_url }}" class="body italic hover:text-black">Kyle Wayne Benson</a>
+        <p class="body leading-relaxed mt-2">{{ site.description }}</p>
+      </div>
+
+      <div class="table w-full" style="border-collapse: collapse;">
+        <div class="table-row">
+          <span class="table-cell text-left pb-4 body italic">Projects</span>
+          <span class="table-cell"></span>
+          <span class="table-cell text-right pb-4 body italic">Date</span>
+        </div>
+        {% for item in cv.projects %}
+        <div class="table-row border-t border-dashed border-subtle">
+          <span class="table-cell body align-top whitespace-no-wrap py-1">{% if item.url %}<a href="{{ item.url }}" class="hover:text-black">{{ item.org }}</a>{% else %}{{ item.org }}{% endif %}</span>
+          <span class="table-cell body align-top py-1 px-4">{{ item.role }}</span>
+          <span class="table-cell text-right body align-top whitespace-no-wrap py-1">{{ item.date }}</span>
+        </div>
+        {% endfor %}
+      </div>
+
+      <div class="table w-full mt-10" style="border-collapse: collapse;">
+        <div class="table-row">
+          <span class="table-cell text-left pb-4 body italic">Work</span>
+          <span class="table-cell text-right pb-4 body italic">Year</span>
+        </div>
+        {% for item in cv.work %}
+        <div class="table-row border-t border-dashed border-subtle">
+          <span class="table-cell body align-top whitespace-no-wrap py-1">{{ item.client }}</span>
+          <span class="table-cell text-right body align-top whitespace-no-wrap py-1">{{ item.year }}</span>
+        </div>
+        {% endfor %}
+      </div>
+
+    </div>
+
+    <a class="wave-text flex flex-1 items-center justify-center body text-subtle text-center bg-mint border-t border-dashed px-2 py-2 mt-10"
+    href="{{ '/' | relative_url }}">
+      <span style="--i:0">N</span><span style="--i:1">&nbsp;</span><span style="--i:2">🚫</span><span style="--i:3">&nbsp;</span><span style="--i:4">-</span><span style="--i:5">&nbsp;</span><span style="--i:6">C</span><span style="--i:7">&nbsp;</span><span style="--i:8">🅾</span><span style="--i:9">&nbsp;</span><span style="--i:10">N</span><span style="--i:11">&nbsp;</span><span style="--i:12">T</span><span style="--i:13">&nbsp;</span><span style="--i:14">E</span><span style="--i:15">&nbsp;</span><span style="--i:16">X</span><span style="--i:17">&nbsp;</span><span style="--i:18">T</span><span style="--i:19">&nbsp;</span><span style="--i:20">-</span><span style="--i:21">&nbsp;</span><span style="--i:22">Z</span><span style="--i:23">&nbsp;</span><span style="--i:24">O</span><span style="--i:25">&nbsp;</span><span style="--i:26">N</span><span style="--i:27">&nbsp;</span><span style="--i:28">E</span><span style="--i:29">❗</span>
+    </a>
+  </div>
+</nav>

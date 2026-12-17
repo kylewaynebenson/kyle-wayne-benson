@@ -31,22 +31,19 @@
 </head>
 <body class="bg-check">
 <div class="site-container lg:flex">
-  {% include workmenu.html %}
+  {% include cv-menu.html %}
   <div id="main" class="main relative flex-grow max-w-full" style="overflow-x: clip;">
     <nav class="top-nav sticky top-0 z-50 bg-lime border-b-2 border-black" id="topNav">
       <div class="flex items-center  lg:justify-between px-2 py-2">
         <div class="flex items-center">
           {% if page.audio %}
-          <audio controls class="h-8">
+          <audio controls class="h-8 w-40 sm:w-auto">
             <source src="{{ '/images/' | relative_url }}{{ page.audio }}" type="audio/mpeg">
           </audio>
           {% endif %}
         </div>
         <div class="flex items-center w-full justify-between lg:w-auto lg:justify-end">
         <a href="#footer" class="body text-subtle mr-6">About</a>
-        {% if page.title != "No Context Kyle" %}
-        <a href="{% link no-context-kyle.html %}" class="body text-subtle mr-6">No context Kyle</a>
-        {% endif %}
         <button class="body text-subtle outline-none flex items-center" onclick="toggleMenu()">
           Menu
           <svg class="ml-2" id="menuIcon" width="22" height="15" viewBox="0 0 22 15" fill="none" xmlns="http://www.w3.org/2000/svg">
