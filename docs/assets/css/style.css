@@ -5736,11 +5736,15 @@ p + p {
 #sideNav {
   display: none;
   position: fixed;
-  top: 0;
+  /* sit below the sticky top nav instead of underneath it */
+  top: var(--nav-height, 0px);
   left: 0;
   right: 0;
   width: 100%;
-  max-height: 80vh;
+  height: calc(100vh - var(--nav-height, 0px));
+  height: calc(100dvh - var(--nav-height, 0px));
+  max-height: none;
+  min-height: 0;
   overflow-y: auto;
   z-index: 40;
 }
